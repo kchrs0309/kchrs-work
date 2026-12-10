@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="robots" content="noindex, nofollow">
+<title>Protected &mdash; EPI deliverables</title>
+<style>html,body{background:#fff;color:#1a1a2e;margin:0;font:15px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.box{max-width:360px;margin:16vh auto;padding:0 20px}h1{font-size:18px;margin:0 0 14px}
+label{display:block;font-size:12px;color:#6b7280;margin:10px 0 3px}
+input{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid #cbd5e1;border-radius:7px;font-size:15px}
+button{margin-top:16px;width:100%;padding:10px;border:0;border-radius:7px;background:#1d4ed8;color:#fff;font-size:15px;cursor:pointer}
+.err{color:#b91c1c;font-size:13px;margin-top:10px;min-height:18px}</style>
+</head><body>
+<div class="box" id="gate">
+  <h1>EPI deliverables &mdash; protected</h1>
+  <form id="f" autocomplete="off">
+    <label>Username</label><input id="u" autocomplete="username">
+    <label>Password</label><input id="p" type="password" autocomplete="current-password">
+    <button type="submit">Unlock</button>
+    <div class="err" id="e"></div>
+  </form>
+</div>
+<script id="payload" type="application/json">{"salt":"yZj1zHn+n3OF9Afz5r/baw==","iv":"qsFBtIfecIyDlJXd","iter":250000,"ct":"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"}</script>
+<script>
+const D = JSON.parse(document.getElementById("payload").textContent);
+const dec = new TextDecoder(), encr = new TextEncoder();
+const fromB64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function tryDecrypt(user, pass){
+  const base = await crypto.subtle.importKey("raw", encr.encode(user+"\n"+pass), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name:"PBKDF2",salt:fromB64(D.salt),iterations:D.iter,hash:"SHA-256"},
+    base, {name:"AES-GCM",length:256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name:"AES-GCM",iv:fromB64(D.iv)}, key, fromB64(D.ct));
+  return dec.decode(pt);
+}
+function render(html){
+  try{ sessionStorage.setItem("epi_u", document.getElementById("u").value||sessionStorage.getItem("epi_u")||"");
+       sessionStorage.setItem("epi_p", document.getElementById("p")? (document.getElementById("p").value||sessionStorage.getItem("epi_p")||"") : sessionStorage.getItem("epi_p")||""); }catch(e){}
+  // 2026-08-28 security fix F9: render in a sandboxed iframe (opaque origin, no
+  // allow-same-origin) so deliverable scripts can never read the credential
+  // sessionStorage. <base target="_top"> keeps links navigating the top page,
+  // where auto-unlock still works. Note: localStorage throws inside the opaque
+  // origin, so tick-persistence-style features degrade on the site (by design).
+  if(!/<base\b/i.test(html)){
+    html = /<head[^>]*>/i.test(html) ? html.replace(/<head([^>]*)>/i, '<head$1><base target="_top">')
+                                     : '<base target="_top">' + html;
+  }
+  document.title = "EPI deliverables";
+  document.body.style.margin = "0";
+  document.body.innerHTML = "";
+  const fr = document.createElement("iframe");
+  fr.setAttribute("sandbox", "allow-scripts allow-forms allow-popups allow-modals allow-downloads allow-top-navigation");
+  fr.setAttribute("allow", "clipboard-write; clipboard-read");
+  fr.style.cssText = "border:0;width:100%;height:100vh;display:block";
+  fr.srcdoc = html;
+  document.body.appendChild(fr);
+}
+document.getElementById("f").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const u=document.getElementById("u").value.trim(), p=document.getElementById("p").value;
+  try{ const html=await tryDecrypt(u,p); try{sessionStorage.setItem("epi_u",u);sessionStorage.setItem("epi_p",p);}catch(e){} render(html); }
+  catch(e){ document.getElementById("e").textContent="Wrong username or password."; }
+});
+// auto-unlock within the same browser session (single sign-on across pages)
+(async () => {
+  try{ const u=sessionStorage.getItem("epi_u"), p=sessionStorage.getItem("epi_p");
+    if(u&&p){ const html=await tryDecrypt(u,p); render(html); } }catch(e){}
+})();
+</script>
+</body></html>

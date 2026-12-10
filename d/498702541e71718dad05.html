@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="robots" content="noindex, nofollow">
+<title>Protected &mdash; EPI deliverables</title>
+<style>html,body{background:#fff;color:#1a1a2e;margin:0;font:15px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.box{max-width:360px;margin:16vh auto;padding:0 20px}h1{font-size:18px;margin:0 0 14px}
+label{display:block;font-size:12px;color:#6b7280;margin:10px 0 3px}
+input{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid #cbd5e1;border-radius:7px;font-size:15px}
+button{margin-top:16px;width:100%;padding:10px;border:0;border-radius:7px;background:#1d4ed8;color:#fff;font-size:15px;cursor:pointer}
+.err{color:#b91c1c;font-size:13px;margin-top:10px;min-height:18px}</style>
+</head><body>
+<div class="box" id="gate">
+  <h1>EPI deliverables &mdash; protected</h1>
+  <form id="f" autocomplete="off">
+    <label>Username</label><input id="u" autocomplete="username">
+    <label>Password</label><input id="p" type="password" autocomplete="current-password">
+    <button type="submit">Unlock</button>
+    <div class="err" id="e"></div>
+  </form>
+</div>
+<script id="payload" type="application/json">{"salt":"CyP2f2LUe0lAh9itiwPvjw==","iv":"5usiFyjP2QEyjkEL","iter":250000,"ct":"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"}</script>
+<script>
+const D = JSON.parse(document.getElementById("payload").textContent);
+const dec = new TextDecoder(), encr = new TextEncoder();
+const fromB64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function tryDecrypt(user, pass){
+  const base = await crypto.subtle.importKey("raw", encr.encode(user+"\n"+pass), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name:"PBKDF2",salt:fromB64(D.salt),iterations:D.iter,hash:"SHA-256"},
+    base, {name:"AES-GCM",length:256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name:"AES-GCM",iv:fromB64(D.iv)}, key, fromB64(D.ct));
+  return dec.decode(pt);
+}
+function render(html){
+  try{ sessionStorage.setItem("epi_u", document.getElementById("u").value||sessionStorage.getItem("epi_u")||"");
+       sessionStorage.setItem("epi_p", document.getElementById("p")? (document.getElementById("p").value||sessionStorage.getItem("epi_p")||"") : sessionStorage.getItem("epi_p")||""); }catch(e){}
+  // 2026-08-28 security fix F9: render in a sandboxed iframe (opaque origin, no
+  // allow-same-origin) so deliverable scripts can never read the credential
+  // sessionStorage. <base target="_top"> keeps links navigating the top page,
+  // where auto-unlock still works. Note: localStorage throws inside the opaque
+  // origin, so tick-persistence-style features degrade on the site (by design).
+  if(!/<base\b/i.test(html)){
+    html = /<head[^>]*>/i.test(html) ? html.replace(/<head([^>]*)>/i, '<head$1><base target="_top">')
+                                     : '<base target="_top">' + html;
+  }
+  document.title = "EPI deliverables";
+  document.body.style.margin = "0";
+  document.body.innerHTML = "";
+  const fr = document.createElement("iframe");
+  fr.setAttribute("sandbox", "allow-scripts allow-forms allow-popups allow-modals allow-downloads allow-top-navigation");
+  fr.setAttribute("allow", "clipboard-write; clipboard-read");
+  fr.style.cssText = "border:0;width:100%;height:100vh;display:block";
+  fr.srcdoc = html;
+  document.body.appendChild(fr);
+}
+document.getElementById("f").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const u=document.getElementById("u").value.trim(), p=document.getElementById("p").value;
+  try{ const html=await tryDecrypt(u,p); try{sessionStorage.setItem("epi_u",u);sessionStorage.setItem("epi_p",p);}catch(e){} render(html); }
+  catch(e){ document.getElementById("e").textContent="Wrong username or password."; }
+});
+// auto-unlock within the same browser session (single sign-on across pages)
+(async () => {
+  try{ const u=sessionStorage.getItem("epi_u"), p=sessionStorage.getItem("epi_p");
+    if(u&&p){ const html=await tryDecrypt(u,p); render(html); } }catch(e){}
+})();
+</script>
+</body></html>
